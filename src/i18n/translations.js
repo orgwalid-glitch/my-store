@@ -63,6 +63,11 @@ const translations = {
     "auth.error.EMAIL_EXISTS": "هذا البريد مسجّل مسبقاً",
     "auth.error.INVALID_CREDENTIALS": "البريد أو كلمة المرور غير صحيحة",
     "auth.error.generic": "حدث خطأ غير متوقع، حاول مرة أخرى",
+        'account.title': 'حسابي',
+    'account.backHome': 'العودة للرئيسية',
+    'account.logout': 'تسجيل الخروج',
+    'nav.account': 'حسابي',
+    'nav.logout': 'خروج',
   },
   en: {
     "language.switch": "العربية",
@@ -132,6 +137,11 @@ const translations = {
     "auth.error.EMAIL_EXISTS": "This email is already registered",
     "auth.error.INVALID_CREDENTIALS": "Incorrect email or password",
     "auth.error.generic": "Something went wrong, please try again",
+        'account.title': 'My account',
+    'account.backHome': 'Back to home',
+    'account.logout': 'Log out',
+    'nav.account': 'My account',
+    'nav.logout': 'Log out',
   },
 };
 
